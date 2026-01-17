@@ -1,0 +1,38 @@
+name: BetterBounty
+version: 1.1.0
+main: com.vireonstudios.betterbounty.BetterBounty
+author: VireonStudios
+description: A better (or the best) bounty plugin. Exact replica of DonutSMP's bounty system.
+website: https://github.com/VireonStudios/BetterBounty
+folia-supported: true
+
+commands:
+  bounty:
+    description: Main bounty command
+    usage: /bounty [stats|add|remove|reload]
+    aliases: [bounties, b]
+    permission: bounty.use
+
+permissions:
+  bounty.use:
+    description: Use basic bounty commands
+    default: true
+  bounty.stats:
+    description: View bounty statistics
+    default: op
+  bounty.remove:
+    description: Remove bounties
+    default: op
+  bounty.reload:
+    description: Reload plugin configuration
+    default: op
+  bounty.admin:
+    description: All admin permissions
+    default: op
+    children:
+      - bounty.stats
+      - bounty.remove
+      - bounty.reload
+
+depend: [Vault]
+softdepend: [PlaceholderAPI]

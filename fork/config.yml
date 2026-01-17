@@ -1,0 +1,39 @@
+messages:
+  no-permission: "&cBu komutu kullanmak için yetkin yok!"
+  stats-usage: "&6Kullanım: /bounty stats [oyuncu]"
+  player-not-found: "&cOyuncu bulunamadı: {player}"
+  
+  stats-header: "&6=== Ödül İstatistikleri ==="
+  stats-active-bounties: "&eAktif Ödüller: &f{count}"
+  stats-total-value: "&eToplam Değer: &f${amount}"
+  stats-today-bounties: "&eBugünkü Ödüller: &f{count}"
+  stats-top-hunters-header: "&6=== En İyi Avcılar ==="
+  stats-top-setters-header: "&6=== En Çok Ödül Koyanlar ==="
+  stats-top-hunter-line: "&e{rank}. &f{player} - &a{count} ödül"
+  stats-top-setter-line: "&e{rank}. &f{player} - &a{count} ödül"
+  
+  player-stats-header: "&6=== {player} İstatistikleri ==="
+  player-bounties-placed: "&eKoyduğu Ödüller: &f{count}"
+  player-bounties-claimed: "&eAldığı Ödüller: &f{count}"
+  player-total-placed: "&eToplam Koyduğu: &f${amount}"
+  player-total-claimed: "&eToplam Aldığı: &f${amount}"
+  player-current-bounty: "&eMevcut Ödülü: &f${amount}"
+  player-no-bounty: "&eMevcut ödülü yok"
+
+settings:
+  max-bounty-amount: 1000000
+  min-bounty-amount: 100
+  max-bounties-per-player: 3
+  bounty-cooldown-seconds: 300
+
+database:
+  type: sqlite
+  file: database.db
+  auto-save-interval: 900
+
+permissions:
+  bounty:
+    stats: "bounty.stats"
+    remove: "bounty.remove"
+    reload: "bounty.reload"
+    admin: "bounty.admin"
